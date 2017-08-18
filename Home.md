@@ -13,6 +13,8 @@ Welcome to the jk64-plugin-passwordstrength wiki!
 
 ## Dynamic Action Attributes
 
+![](https://raw.githubusercontent.com/jeffreykemp/jk64-plugin-passwordstrength/master/src/plugin-attributes.PNG)
+
 * **Show Feedback Warning** (Yes/No)
 * **Show Feedback Suggestions** (Yes/No)
 * **Minimum Password Length** (default is 8)
